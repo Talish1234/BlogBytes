@@ -1,0 +1,32 @@
+# Logs
+logs
+*.log
+/frontend/npm-debug.log*
+/frontend/yarn-debug.log*
+/frontend/yarn-error.log*
+/frontend/pnpm-debug.log*
+/frontend/lerna-debug.log*
+
+node_modules/
+**/node_modules/
+
+dist/
+**/dist/
+dist-ssr/
+**/dist-ssr/
+
+# Ignore all .local files
+*.local
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# .env file
+/backend/.env
