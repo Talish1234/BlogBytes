@@ -102,6 +102,8 @@ BlogBytes/
     cloud_name: {/* Your Cloudinary cloud name */},
     uploadPreset: {/* Your upload preset */}
     ```
+    You can find these in your Cloudinary Dashboard:
+    Settings → Upload → Upload Presets
 
 4. **Run the development servers**
 
